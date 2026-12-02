@@ -334,7 +334,7 @@ const GalleryPage = () => {
   return (
     <main className={styles.galleryPage}>
       <section className={styles.pageHeader}>
-        <HomeTitle text="Barrie Mosque Gallery" />
+        <HomeTitle text="Barrie Mosque Gallery" as="h1" />
         <p className={styles.subheading}>Mosque Interior</p>
         <p className={styles.pageIntro}>
           Step into the spiritual heart of Barrie Mosque through curated

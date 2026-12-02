@@ -69,12 +69,9 @@ export default function Home() {
     }
   }, []);
 
-  useEffect(() => {
-    document.title = "Best Mosque in Barrie | Barrie Mosque (Noor-Ul-Islam) | Zakat, Sadaqah, Donations, Janazah, Marriage, Islamic School Near Me| Serving Barrie, Newmarket, Orillia, Midland, Muskoka & Simcoe County";
-  }, []);
   return (
     <main>
-      <Slide src={hero3} heading={verse?.aayah} subheading={verse?.translation} surahName={`${verse?.aayahNum} : ${verse?.surah}`} />
+      <Slide headingAs="p" src={hero3} heading={verse?.aayah} subheading={verse?.translation} surahName={`${verse?.aayahNum} : ${verse?.surah}`} />
       <Welcome />
       <HomeTitle text={'Daily Prayer Timings & Jummah Schedule'} as="h2" />
       <NamazTimings />

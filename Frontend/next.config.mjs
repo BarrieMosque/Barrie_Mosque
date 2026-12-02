@@ -10,7 +10,6 @@ const nextConfig = {
     },
     reactStrictMode: true,
     trailingSlash: true,
-    skipTrailingSlashRedirect: true,
     // Disable static optimization for pages that use client-side hooks
     experimental: {
         esmExternals: false,

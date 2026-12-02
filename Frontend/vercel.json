@@ -1,0 +1,7 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/sunday-islamic-school", "destination": "/sunday-school/", "permanent": true },
+    { "source": "/sunday-islamic-school/", "destination": "/sunday-school/", "permanent": true }
+  ]
+}

@@ -2,12 +2,12 @@ import Image from 'next/image';
 import Button3 from '../Shared/Buttons/Button3';
 import styles from './home.module.scss';
 import "@fontsource/amiri-quran/400.css";
-const Slide = ({ src, heading, subheading, surahName, btnText }) => (
+const Slide = ({ src, heading, subheading, surahName, btnText, headingAs: HeadingTag = 'h1' }) => (
     <div className={styles.slideContainer}>
         <div className={styles.slideImageWrapper}>
             <Image
                 src={src}
-                alt={heading}
+                alt={typeof heading === 'string' && heading ? heading : 'Barrie Mosque'}
                 fill
                 sizes="100vw"
                 priority
@@ -15,7 +15,7 @@ const Slide = ({ src, heading, subheading, surahName, btnText }) => (
             />
         </div>
         <div className={styles.slideOverlay}>
-            <h1 className={styles.slideHeading}>{heading}</h1>
+            <HeadingTag className={styles.slideHeading}>{heading}</HeadingTag>
             <p className={styles.slideSubheading}>{subheading}</p>
             <p className={styles.slideSubheading}>{surahName}</p>
             {btnText &&

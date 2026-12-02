@@ -3,6 +3,7 @@ import { ArrowDropDown } from "@mui/icons-material";
 import { Grid } from "@mui/material";
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useLayoutEffect, useState } from "react";
 import logo from "@/assets/images/logos/logo1.png";
 import about5 from "@/assets/images/shared/about5.jpg";
@@ -17,6 +18,7 @@ import styles from "./navbar.module.scss";
 
 const Navbar = () => {
   const [isMobile, setIsMobile] = useState(false);
+  const router = useRouter();
 
   useLayoutEffect(() => {
     const handleResize = () => {
@@ -30,7 +32,7 @@ const Navbar = () => {
   }, []);
 
   const handleClick = () => {
-    window.open("https://donorchoice.ca/barriemosque", "_blank");
+    router.push("/donate/");
   };
 
   if (isMobile) {

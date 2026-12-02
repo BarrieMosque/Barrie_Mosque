@@ -1,5 +1,5 @@
 import styles from './home.module.scss';
-const HomeTitle = ({ text, as = 'h1' }) => {
+const HomeTitle = ({ text, as = 'h2' }) => {
     const HeadingTag = as;
     return (
         <div className={styles.titleContainer}>

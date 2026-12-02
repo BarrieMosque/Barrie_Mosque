@@ -53,6 +53,8 @@ export const communityItems = [
 
 
 export const servicesItems = [
+    { title: 'Prayer Times', subTitle: 'Daily prayer, Jummah and Eid prayer times in Barrie', ref: '/prayer-times' },
+    { title: 'Donate: Zakat & Sadaqah', subTitle: 'Give Zakat, Sadaqah and Zakat al-Fitr to Barrie Mosque', ref: '/donate' },
     { title: 'Marriage', subTitle: "See all available slots for Barrie Mosque & process your booking online", ref: "/marriage" },
     { title: 'Funeral ', subTitle: "Helping you during this difficult time", ref: "/funeral" },
     { title: 'Umrah Services', subTitle: "Umrah Packages 2026 from Canada", ref: "/umrah-services" },

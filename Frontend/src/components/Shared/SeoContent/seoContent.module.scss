@@ -1,0 +1,70 @@
+@import '../../../styles/colors.scss';
+
+.wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  font-family: 'Quicksand', sans-serif;
+  color: $color-text-secondary;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+
+  h2 { color: $color-primary; margin: 32px 0 12px; }
+  h3 { color: $color-primary; margin: 20px 0 8px; font-size: 1.1rem; }
+  p, li { color: $color-text-secondary; }
+  a { color: $color-primary; text-decoration: underline; }
+  ul, ol { padding-left: 22px; }
+}
+
+.intro { font-size: 1.1rem; color: $color-text-primary; }
+
+.callout {
+  border-left: 4px solid $color-secondary;
+  background: rgba(198, 155, 71, 0.1);
+  padding: 12px 16px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.ctaRow { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+
+.cta {
+  display: inline-block;
+  background: $color-secondary;
+  color: $color-primary !important;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none !important;
+}
+
+.faq details {
+  border-bottom: 1px solid rgba(4, 42, 41, 0.15);
+  padding: 10px 0;
+}
+.faq summary { cursor: pointer; list-style-position: inside; }
+.faq summary h3 { display: inline; margin: 0; }
+.faq details p { margin: 8px 0 0; }
+
+.related ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+.calculator {
+  background: #fff;
+  border: 1px solid $color-secondary;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+
+  label { display: block; font-weight: 600; margin-top: 12px; color: $color-primary; }
+  input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+}
+.result { margin-top: 18px; font-size: 1.2rem; font-weight: 700; color: $color-primary; }
+.hint { font-size: 0.9rem; color: $color-text-primary; margin: 2px 0 0; }

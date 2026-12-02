@@ -36,11 +36,11 @@ const Footer = () => {
                 <Grid item xs={12} display="flex" flexDirection="column" rowGap={1.5}>
                     <div className={`row-gap-2 ${styles.refLink}`} >
                         <LocationCity fontSize="small" />
-                        <p>Barrie Mosque<br />155 Ferris Lane, <br /> Barrie, Ontario, Canada</p>
+                        <p>Barrie Mosque<br />155 Ferris Lane, <br/> Barrie, ON L4M 1Z3, Canada</p>
                     </div>
                     <div className={`row-gap-2 ${styles.refLink}`} >
                         <Phone fontSize="small" />
-                        <p>(705) 726-4594</p>
+                        <p><a className={styles.infoText} href="tel:+17057264594">(705) 726-4594</a></p>
                     </div>
                     <div className={`row-gap-2 ${styles.refLink}`} >
                         <Email fontSize="small" />
@@ -91,7 +91,7 @@ const Footer = () => {
                         </IconButton>
                     </Link>
                 </Grid>
-                <Link href={"https://donorchoice.ca/barriemosque"} target='_blank'>
+                <Link href="/donate/">
                     <Button1>Donate Now</Button1>
                 </Link>
             </Grid>

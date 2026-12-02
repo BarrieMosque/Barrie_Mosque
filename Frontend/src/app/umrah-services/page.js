@@ -6,7 +6,7 @@ import umrahServicesImage from "@/assets/images/shared/Umrah Services.jpeg";
 const UmrahServicesPage = () => {
   return (
     <main style={{ padding: "24px 16px", maxWidth: "1000px", margin: "0 auto" }}>
-      <HomeTitle text={"Umrah Services"} />
+      <HomeTitle text={"Umrah Services"} as="h1" />
 
       <div style={{ marginBottom: "24px" }}>
         <img
