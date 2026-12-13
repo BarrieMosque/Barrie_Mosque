@@ -19,7 +19,7 @@ const ROUTES = [
   ['our-imam', 0.7],
   ['islamic-counseling', 0.6],
   ['reverts-to-islam', 0.6],
-  ['ramadan-calendar-2026', 0.6],
+ // ['ramadan-calendar-2026', 0.6],
   ['umrah-services', 0.6],
   ['activities-and-events', 0.6],
   ['about-islam', 0.5],
