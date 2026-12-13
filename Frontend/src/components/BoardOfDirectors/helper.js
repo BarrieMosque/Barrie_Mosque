@@ -8,11 +8,11 @@ import ZahedJaved from '@/assets/images/shared/Zahed Javed.jpeg';
 export const bodItems = [
     { name: "Yusuf Haroon", post: "President ", img: Yousuf_Haroon },
     { name: "Yusuf Shah", post: "General Secretory", img: bod2 },
-    { name: "Shafiq Mohamed", post: "Organizing Secretary", img: ShafiqMohamed },
+    { name: "Shafiq Mohamed", post: "General Secretary", img: ShafiqMohamed },
     { name: "Bashir Barez", post: "Treasurer ", img: bod1 },
     { name: "Mohamed Elwan", post: "Youth Coordinator ", img: bod2 },
     { name: "Aabid Sidiqi", post: "Sunday School Principle", img: bod2 },
-    { name: "Shahid Iqbal", post: "General Member", img: ShahidIqbal },
-    { name: "Zahed Javed", post: "General Member", img: ZahedJaved },
-    { name: "Abdelkarim Kessara ", post: "General Member", img: bod2 },
+    { name: "Shahid Iqbal", post: "Organizing Secretary", img: ShahidIqbal },
+    { name: "Abdullah Benissa", post: "General Member", img: bod2 },
+    { name: "Mujtaba Qauomi", post: "General Member", img: bod2 },
 ]
