@@ -44,7 +44,7 @@ export default function ZakatAlFitrPage() {
           { href: '/sadaqah/', label: 'Sadaqah' },
           { href: '/donate/', label: 'Donate' },
           { href: '/prayer-times/', label: 'Prayer times' },
-          { href: '/ramadan-calendar-2026/', label: 'Ramadan calendar' },
+          // { href: '/ramadan-calendar-2026/', label: 'Ramadan calendar' },
         ]} />
       </ContentWrapper>
     </main>
