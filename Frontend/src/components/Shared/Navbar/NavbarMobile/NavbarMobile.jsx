@@ -82,9 +82,11 @@ const NavbarMobile = ({ handleClick }) => {
                     <ListItem component={Link} href="/">
                         <ListItemText primary="Home" />
                     </ListItem>
+        {/*
                     <ListItem component={Link} href="/ramadan-calendar-2026" onClick={toggleDrawer(false)}>
                         <ListItemText primary="Ramadan Calendar 2026" />
                     </ListItem>
+                    */}
                     <ListItem onClick={handleToggleDropdown('aboutUs')}>
                         <ListItemText primary="About Us" />
                         {openDropdowns.aboutUs ? <ExpandLess /> : <ExpandMore />}
